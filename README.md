@@ -1,8 +1,9 @@
 # MovingPandas Tutorial
 
-# University of Graz
-## Department of Geography and Regional Science  
+## University of Graz - Department of Geography and Regional Science  
 GIS 2 – Winter Semester 2026/27
+
+
 
 This tutorial uses GPS points and timestamps to show how your speed varies along a route. All you need is a GPX file with timestamps. Save it as `Route.gpx` next to the scripts to make your own cheap Strava ;)
 
