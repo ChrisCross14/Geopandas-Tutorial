@@ -44,8 +44,6 @@ ax = trajectory.plot( column="speed_kmh",
 ax.set_title("MovingPandas - Skitour Visualization")
 ax.set_axis_off()
 
-
-
 #add basemap for better visualization
 from xyzservices import TileProvider
 
@@ -58,7 +56,6 @@ austria_basemap = TileProvider(
     attribution="© basemap.at",
     max_zoom=19,
 )
-
 #create interactive
 hv.extension("bokeh")
 
