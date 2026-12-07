@@ -5,7 +5,7 @@ GIS 2 – Winter Semester 2026/27
 
 
 
-This tutorial uses GPS points and timestamps to show how your speed varies along a route. All you need is a GPX file with timestamps. Save it as `Route.gpx` next to the scripts to make your own cheap Strava ;)
+This tutorial uses GPS points and timestamps to show how your speed varies along a route. All you need is a GPX file with timestamps. Save it as `Route.gpx` next to the scripts to make your own cheap Strava version ;)
 
 - `Standard.py` uses GeoPandas to plot the route and calculate its length.
 - `MovingPandas.py` calculates speed between GPS points and colors the route by speed. It also opens an interactive map with a basemap in your browser.
@@ -18,7 +18,7 @@ Open the project folder in VS Code and install the required packages in the term
 python3 -m pip install geopandas matplotlib movingpandas hvplot geoviews
 ```
 
-Run the examples:
+Just Run the examples and get your interactive map:
 
 ```bash
 python3 Standard.py
